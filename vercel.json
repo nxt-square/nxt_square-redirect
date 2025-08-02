@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/",                
+      "destination": "https://shop.nxtsq.com",
+      "permanent": true
+    },
+    {
+      "source": "/jp",                
+      "destination": "https://shop.nxtsq.com",
+      "permanent": true
+    }
+  ]
+}
